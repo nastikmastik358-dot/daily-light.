@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Light</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div>
+        <div class="brand">DAILY LIGHT</div>
+        <div class="tagline">A little space to grow</div>
+      </div>
+      <button id="favoritesToggle" class="icon-button" aria-label="Show saved cards" title="Saved cards">♡</button>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow" id="dateLabel">YOUR DAILY MOMENT</p>
+      <h1 id="sectionTitle">A little light for today.</h1>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+      <div class="card-content">
+        <div class="card-top">
+          <span class="tiny-star">✧</span>
+          <span id="categoryLabel">SELF LOVE</span>
+          <span class="tiny-star">✧</span>
+        </div>
+        <p class="card-kicker">TODAY'S REMINDER</p>
+        <h2 id="quote">You are allowed to begin again.</h2>
+        <p id="message" class="message">Your next chapter can start with one small, kind choice.</p>
+        <div class="ornament">☼</div>
+        <p class="reflection-label">A MOMENT TO REFLECT</p>
+        <p id="reflection" class="reflection">What is one thing you can give yourself permission to try?</p>
+      </div>
+      <div class="card-footer">
+        <span id="cardNumber">01 / 30</span>
+        <span>DAILY LIGHT</span>
+      </div>
+    </section>
+
+    <section class="action-area">
+      <label for="categorySelect">Choose your focus</label>
+      <select id="categorySelect">
+        <option value="All">Surprise me</option>
+        <option value="Self Love">Self Love</option>
+        <option value="Confidence">Confidence</option>
+        <option value="Abundance">Abundance</option>
+        <option value="Inner Peace">Inner Peace</option>
+        <option value="Growth">Growth</option>
+      </select>
+      <div class="buttons">
+        <button id="saveButton" class="secondary">♡ <span>Save</span></button>
+        <button id="shareButton" class="secondary">↗ <span>Share</span></button>
+        <button id="nextButton" class="primary">A new thought <span>→</span></button>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <footer class="footer">Breathe in. Begin again. <span>✧</span></footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>

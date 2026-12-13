@@ -1,0 +1,25 @@
+{
+  "name": "Daily Light \u2013 Daily Growth Cards",
+  "short_name": "Daily Light",
+  "description": "A little daily moment of clarity, confidence and personal growth.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6eaf3",
+  "theme_color": "#f6eaf3",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6eaf3">
+  <meta name="description" content="A little daily moment of clarity, confidence and personal growth.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Daily Light</title>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <div class="brand-icon">✦</div>
+      <div><div class="brand">DAILY LIGHT</div><div class="subbrand">A little space to grow</div></div>
+      <button class="round-btn" id="savedView" aria-label="Saved cards">♡</button>
+    </header>
+
+    <section class="welcome">
+      <p class="eyebrow" id="todayLabel">YOUR DAILY MOMENT</p>
+      <h1 id="pageTitle">A little light for today.</h1>
+    </section>
+
+    <article class="daily-card" aria-live="polite">
+      <div class="sparkle s1">✧</div><div class="sparkle s2">✦</div>
+      <div class="card-inner">
+        <div class="category" id="category">SELF LOVE</div>
+        <p class="kicker">TODAY'S REMINDER</p>
+        <h2 id="quote">You are allowed to begin again.</h2>
+        <p class="message" id="message">Your next chapter can start with one small, kind choice.</p>
+        <div class="sun">☼</div>
+        <p class="reflect-label">A MOMENT TO REFLECT</p>
+        <p class="reflection" id="reflection">What is one thing you can give yourself permission to try?</p>
+      </div>
+      <footer class="card-foot"><span id="count">01 / 30</span><span>DAILY LIGHT</span></footer>
+    </article>
+
+    <section class="controls">
+      <label for="focus">Choose your focus</label>
+      <select id="focus">
+        <option value="All">Surprise me</option>
+        <option>Self Love</option><option>Confidence</option><option>Abundance</option>
+        <option>Inner Peace</option><option>Growth</option>
+      </select>
+      <div class="actions">
+        <button class="soft" id="save">♡ <span>Save</span></button>
+        <button class="soft" id="share">↗ <span>Share</span></button>
+        <button class="main-btn" id="next">New thought →</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </section>
+
+    <section class="install-tip" id="installTip">
+      <span>✧</span> Add Daily Light to your home screen for a little reminder every day.
+      <button id="installButton" hidden>Install</button>
+    </section>
+    <footer class="bottom">Breathe in. Begin again. <span>✧</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
